@@ -2290,6 +2290,8 @@ def _cmd_watch():
     from agent_reach.config import Config
     from agent_reach.doctor import check_all
 
+import utils.transport
+import utils.session
     config = Config(read_only=True)
     issues = []
 
